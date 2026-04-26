@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Consultation | HelloPod</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#ffffff] text-[#0a0a0a] antialiased selection:bg-[#0a0a0a] selection:text-white overflow-x-hidden font-sans">
+
+    <nav id="navbar" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-3xl transition-all duration-300">
+        <div class="flex items-center justify-between px-4 pl-6 py-3 bg-white/90 backdrop-blur-md rounded-full" style="box-shadow: 0 0 0 1px rgba(0,0,0,0.04), 0 1px 1px -0.5px rgba(0,0,0,0.04), 0 3px 3px -1.5px rgba(0,0,0,0.04), 0 6px 6px -3px rgba(0,0,0,0.04), 0 12px 12px -6px rgba(0,0,0,0.04), 0 24px 24px -12px rgba(0,0,0,0.04)">
+            <a href="index.html" class="text-lg font-medium tracking-tight text-[#0a0a0a] hover:opacity-80 transition-colors">hellopod</a>
+            <nav class="hidden md:flex items-center gap-10">
+                <a href="capabilities.html" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">Capabilities</a>
+                <a href="industries.html" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">Industries</a>
+                <a href="#" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">Where to Start</a>
+                <a href="#" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">Insights</a>
+            </nav>
+            <div class="hidden md:flex items-center gap-6">
+                <a href="#" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">About</a>
+                <a href="booking.html" class="px-4 py-2 text-sm font-medium bg-[#0a0a0a] text-white rounded-full hover:opacity-80 transition-all">Book a Call</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-[#0a0a0a]"><i data-lucide="menu" class="w-6 h-6"></i></button>
+        </div>
+    </nav>
+
+    <main class="min-h-screen bg-[#ffffff] pt-32">
+        <section class="py-24 px-6 md:px-12">
+            <div class="max-w-[1440px] mx-auto">
+                <p class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-4 animate-letter-reveal">Get Started</p>
+                <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-light tracking-tighter leading-[1.05] text-[#0a0a0a] mb-8 animate-letter-reveal animation-delay-100">
+                    Let's put AI to work.
+                </h1>
+            </div>
+        </section>
+
+        <section class="py-24 px-6 md:px-12 border-t border-[#e5e5e5]">
+            <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="font-display text-3xl md:text-4xl tracking-tight mb-8 animate-reveal-up">Schedule Your Consultation</h2>
+                    <p class="text-xl text-[#737373] mb-12 animate-reveal-up animation-delay-100">
+                        Tell us about your AI opportunities.
+                    </p>
+                    
+                    
+                    <form class="space-y-6" onsubmit="window.location.href='confirmation.html';return false;">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-2 block">Full Name *</label>
+                                <input type="text" placeholder="John Doe" required class="w-full p-4 bg-white border border-[#e5e5e5] text-[#0a0a0a] focus:outline-none focus:border-[#0a0a0a]">
+                            </div>
+                            <div>
+                                <label class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-2 block">Company Name *</label>
+                                <input type="text" placeholder="Acme Corp" required class="w-full p-4 bg-white border border-[#e5e5e5] text-[#0a0a0a] focus:outline-none focus:border-[#0a0a0a]">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-2 block">Email Address *</label>
+                                <input type="email" placeholder="john@company.com" required class="w-full p-4 bg-white border border-[#e5e5e5] text-[#0a0a0a] focus:outline-none focus:border-[#0a0a0a]">
+                            </div>
+                            <div>
+                                <label class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-2 block">Phone Number *</label>
+                                <input type="tel" placeholder="+1 (555) 000-0000" required class="w-full p-4 bg-white border border-[#e5e5e5] text-[#0a0a0a] focus:outline-none focus:border-[#0a0a0a]">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-2 block">How can we help? *</label>
+                            <select required class="w-full p-4 bg-white border border-[#e5e5e5] text-[#0a0a0a] focus:outline-none focus:border-[#0a0a0a]">
+                                <option value="">Select an option</option>
+                                <option value="transformation">AI Transformation</option>
+                                <option value="strategy">AI Strategy Consulting</option>
+                                <option value="poc">Proof of Concept</option>
+                                <option value="build">Build & Deploy</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="bg-[#0a0a0a] text-white rounded-full px-8 py-4 font-medium hover:opacity-80 transition-colors flex items-center gap-3 text-lg w-full justify-center">
+                            Schedule Consultation <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="lg:pl-12 lg:border-l border-[#e5e5e5]">
+                    <p class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-6 animate-reveal-up">What to expect</p>
+                    <div class="space-y-8 animate-reveal-up animation-delay-100">
+                        <div>
+                            <h3 class="font-display text-xl mb-2">15-Minute Discovery Call</h3>
+                            <p class="text-[#737373]">We'll learn about your business and AI opportunities.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl mb-2">No Sales Pressure</h3>
+                            <p class="text-[#737373]">We're here to help, not sell.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl mb-2">Clear Next Steps</h3>
+                            <p class="text-[#737373]">We'll outline a practical roadmap.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 px-6 md:px-12 border-t border-[#e5e5e5]">
+            <div class="max-w-[1440px] mx-auto grid grid-cols-4 gap-8 text-center">
+                <div class="animate-reveal-up">
+                    <span class="font-display text-4xl block mb-2">200+</span>
+                    <span class="text-sm text-[#737373]">Team Members</span>
+                </div>
+                <div class="animate-reveal-up animation-delay-100">
+                    <span class="font-display text-4xl block mb-2">2 wks</span>
+                    <span class="text-sm text-[#737373]">To Working PoC</span>
+                </div>
+                <div class="animate-reveal-up animation-delay-200">
+                    <span class="font-display text-4xl block mb-2">50+</span>
+                    <span class="text-sm text-[#737373]">Enterprise Clients</span>
+                </div>
+                <div class="animate-reveal-up animation-delay-300">
+                    <span class="font-display text-4xl block mb-2">$2B+</span>
+                    <span class="text-sm text-[#737373]">Value Delivered</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white text-[#0a0a0a] pt-24 pb-12 border-t border-[#e5e5e5]">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-[#0a0a0a]">
+                            <path d="M4 12L12 4L20 12L12 20L4 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M4 12H20" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="font-display text-2xl tracking-tight">hellopod</span>
+                    </div>
+                    <p class="text-xl text-[#737373]">The AI Reimagination Company.</p>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-[#e5e5e5] text-sm text-[#737373]">
+                <p>© 2026 HelloPod. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

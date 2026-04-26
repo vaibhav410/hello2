@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelloPod | The AI Reimagination Company</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&family=Sora:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#ffffff] text-[#0a0a0a] antialiased selection:bg-[#0a0a0a] selection:text-white overflow-x-hidden font-sans">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-3xl transition-all duration-300">
+        <div class="flex items-center justify-between px-4 pl-6 py-3 bg-white/90 backdrop-blur-md rounded-full" style="box-shadow: 0 0 0 1px rgba(0,0,0,0.04), 0 1px 1px -0.5px rgba(0,0,0,0.04), 0 3px 3px -1.5px rgba(0,0,0,0.04), 0 6px 6px -3px rgba(0,0,0,0.04), 0 12px 12px -6px rgba(0,0,0,0.04), 0 24px 24px -12px rgba(0,0,0,0.04)">
+            <a href="index.html" class="text-lg font-medium tracking-tight text-[#0a0a0a] hover:opacity-80 transition-colors">hellopod</a>
+            
+            <nav class="hidden md:flex items-center gap-10">
+                <a href="capabilities.html" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">Capabilities</a>
+                <a href="industries.html" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">Industries</a>
+                <a href="#" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">Where to Start</a>
+                <a href="#" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">Insights</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-6">
+                <a href="#" class="text-sm text-[#737373] hover:text-[#0a0a0a] transition-colors">About</a>
+                <a href="booking.html" class="px-4 py-2 text-sm font-medium bg-[#0a0a0a] text-white rounded-full hover:opacity-80 transition-all">Book a Call</a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-[#0a0a0a]"><i data-lucide="menu" class="w-6 h-6"></i></button>
+        </div>
+
+        <div id="mobile-menu" class="hidden border-t border-[#e5e5e5] px-6 py-8 md:hidden bg-white/95 backdrop-blur-md rounded-b-2xl">
+            <nav class="flex flex-col gap-6">
+                <a href="capabilities.html" class="text-lg text-[#0a0a0a]">Capabilities</a>
+                <a href="industries.html" class="text-lg text-[#0a0a0a]">Industries</a>
+                <a href="#" class="text-lg text-[#0a0a0a]">Where to Start</a>
+                <a href="#" class="text-lg text-[#0a0a0a]">Insights</a>
+                <a href="#" class="text-lg text-[#0a0a0a]">About</a>
+                <a href="booking.html" class="mt-4 bg-[#0a0a0a] px-5 py-3 text-center text-sm font-medium text-white rounded-full">Book a Call</a>
+            </nav>
+        </div>
+    </nav>
+
+    <main class="min-h-screen bg-[#ffffff]">
+        
+        <!-- Hero Section with Folder B Scroll Animation -->
+        <section id="hero" class="relative">
+            <div class="sticky top-0 h-screen overflow-hidden">
+                <div class="flex h-full w-full items-center justify-center">
+                    <div class="relative flex h-full w-full items-stretch justify-center" id="hero-grid" style="gap: 0px;">
+                        
+                        <!-- Left Images Panel -->
+                        <div class="flex h-full flex-row" id="hero-left" style="width: 0%; gap: 0px; opacity: 0;">
+                            <div class="relative h-full overflow-hidden" style="flex: 1;">
+                                <img src="images/hero-side-1.png" alt="Manufacturing" class="absolute inset-0 w-full h-full object-cover" />
+                            </div>
+                            <div class="relative h-full overflow-hidden" style="flex: 1;">
+                                <img src="images/hero-side-2.png" alt="AI Technology" class="absolute inset-0 w-full h-full object-cover" />
+                            </div>
+                        </div>
+
+                        <!-- Center Image with Text -->
+                        <div class="relative" id="hero-center" style="width: 100%; height: 100%; flex: 0 0 auto;">
+                            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+                                <source src="images/vedio-bg.mp4" type="video/mp4">
+                            </video>
+                            <div class="absolute inset-0 bg-black/40 z-5"></div>
+                            <div class="absolute inset-0 flex items-center justify-center z-10" id="hero-text" style="opacity: 1; transform: translateY(-200px);">
+                                <h1 class="whitespace-nowrap text-[30vw] font-bold leading-[0.8] tracking-tighter text-white">
+                                    <span class="inline-block animate-letter-reveal opacity-0" style="animation-delay: 0s;">H</span>
+                                    <span class="inline-block animate-letter-reveal opacity-0" style="animation-delay: 0.08s;">E</span>
+                                    <span class="inline-block animate-letter-reveal opacity-0" style="animation-delay: 0.16s;">L</span>
+                                    <span class="inline-block animate-letter-reveal opacity-0" style="animation-delay: 0.24s;">L</span>
+                                    <span class="inline-block animate-letter-reveal opacity-0" style="animation-delay: 0.32s;">O</span>
+                                    <span class="inline-block animate-letter-reveal opacity-0" style="animation-delay: 0.40s;">P</span>
+                                    <span class="inline-block animate-letter-reveal opacity-0" style="animation-delay: 0.48s;">O</span>
+                                    <span class="inline-block animate-letter-reveal opacity-0" style="animation-delay: 0.56s;">D</span>
+                                </h1>
+                            </div>
+                            <img src="images/hero-mono.png" alt="AI" class="absolute inset-0 z-[15] w-full h-full object-cover mix-blend-overlay opacity-60" />
+                        </div>
+
+                        <!-- Right Images Panel -->
+                        <div class="flex h-full flex-row" id="hero-right" style="width: 0%; gap: 0px; opacity: 0;">
+                            <div class="relative h-full overflow-hidden" style="flex: 1;">
+                                <img src="images/hero-side-3.png" alt="Data Center" class="absolute inset-0 w-full h-full object-cover" />
+                            </div>
+                            <div class="relative h-full overflow-hidden" style="flex: 1;">
+                                <img src="images/hero-side-4.png" alt="Tech" class="absolute inset-0 w-full h-full object-cover" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tagline at bottom -->
+            <div class="pointer-events-none fixed bottom-0 left-0 right-0 z-10 px-6 pb-12 md:px-12 md:pb-16" style="opacity: 1;">
+                <p class="text-2xl md:text-3xl lg:text-[2.5rem] leading-snug text-white">
+                    Reimagine every<br>process. Accelerate every outcome.
+                </p>
+            </div>
+
+            <div class="h-[200vh]"></div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="relative px-6 py-24 md:px-12 bg-[#0a0a0a]" style="min-height: 100vh;">
+            <div class="sticky top-0 h-screen flex items-center justify-center overflow-hidden">
+                <div class="w-full max-w-4xl text-center">
+                    <h2 class="text-[8vw] md:text-[6vw] font-medium leading-tight tracking-tighter text-white text-center font-display">
+                        We Put AI to Work
+                    </h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services / Products Grid like Folder B -->
+        <section class="relative py-20 md:py-32 px-4 bg-[#0a0a0a]">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 w-full max-w-6xl mx-auto auto-rows-[180px] md:auto-rows-[220px]">
+                <div class="relative overflow-hidden border border-[#e5e5e5] col-span-2 row-span-2 group">
+                    <img src="images/4312e1bb-e030-4528-b6df-8a6ea69fe384.png" alt="AI" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="font-display text-2xl text-white">AI Transformation</h3>
+                        <p class="text-sm text-white/70">End-to-end AI for your business</p>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden border border-[#e5e5e5] group">
+                    <img src="images/b2401fa5-4eac-465f-b1f9-014aadc182ee.png" alt="Data" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="relative overflow-hidden border border-[#e5e5e5] group">
+                    <img src="images/dd1b32a8-3722-4ea2-8808-10d53532809d.png" alt="ML" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="relative overflow-hidden border border-[#262626] row-span-2 group">
+                    <img src="images/61af06cc-84d0-4031-a0ed-76fc43b1c1e1.png" alt="Robot" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6">
+                        <h3 class="font-display text-xl text-white">Automation</h3>
+                        <p class="text-xs text-white/70">Smart workflows</p>
+                    </div>
+                </div>
+
+                <div class="relative overflow-hidden border border-[#e5e5e5] group">
+                    <img src="images/249083d2-c49c-4c06-a125-376284d90c42.png" alt="Neural" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="relative overflow-hidden border border-[#262626] col-span-2 group">
+                    <img src="images/7638f650-8586-4403-8c13-141921a04f9d.png" alt="Tech" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                </div>
+
+                <div class="relative overflow-hidden border border-[#e5e5e5] group">
+                    <img src="images/5b3bdb95-fac7-4d22-aa97-98b5d547b2db.png" alt="System" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Marquee -->
+        <section class="border-t border-[#e5e5e5] py-16 overflow-hidden">
+            <p class="font-mono text-xs tracking-widest uppercase text-center mb-12 text-[#737373]">Trusted By</p>
+            <div class="animate-marquee">
+                <div class="flex items-center">
+                    <div class="px-16 border-r border-[#e5e5e5] h-12 flex items-center justify-center"><span class="font-display text-xl text-[#737373]">AQUACYCL</span></div>
+                    <div class="px-16 border-r border-[#e5e5e5] h-12 flex items-center justify-center"><span class="font-display text-xl text-[#737373]">American Museum</span></div>
+                    <div class="px-16 border-r border-[#e5e5e5] h-12 flex items-center justify-center"><span class="font-display text-xl text-[#737373] flex items-center gap-2"><i data-lucide="shield" class="w-5 h-5"></i> Arkose Labs</span></div>
+                    <div class="px-16 border-r border-[#e5e5e5] h-12 flex items-center justify-center"><span class="font-display text-xl text-[#737373]">hawx</span></div>
+                    <div class="px-16 border-r border-[#e5e5e5] h-12 flex items-center justify-center"><span class="font-display text-xl text-[#737373]">ORBCOMM</span></div>
+                    <div class="px-16 border-r border-[#e5e5e5] h-12 flex items-center justify-center"><span class="font-display text-xl text-[#737373]">KaizenHealth</span></div>
+                    <div class="px-16 border-r border-[#e5e5e5] h-12 flex items-center justify-center"><span class="font-display text-xl text-[#737373]">DECERNA</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Links -->
+        <section class="border-t border-[#e5e5e5] py-24 px-6 md:px-12">
+            <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <h4 class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-4">Services</h4>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">AI Transformation</a>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">AI Strategy</a>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">Proof of Concept in 2 Weeks</a>
+                </div>
+                <div>
+                    <h4 class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-4">Industries</h4>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">Manufacturing</a>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">Healthcare</a>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">Financial Services</a>
+                </div>
+                <div>
+                    <h4 class="font-mono text-xs tracking-widest uppercase text-[#737373] mb-4">Company</h4>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">About</a>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">Where to Start</a>
+                    <a href="#" class="block text-[#737373] hover:text-[#0a0a0a] transition-colors py-1">Contact</a>
+                </div>
+                <div class="lg:pl-12 lg:border-l border-[#e5e5e5]">
+                    <p class="text-[#737373] leading-relaxed">HelloPod is enabling the world to reimagine what's possible with AI.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white text-[#0a0a0a] pt-16 pb-12 border-t border-[#e5e5e5]">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-[#0a0a0a]">
+                            <path d="M4 12L12 4L20 12L12 20L4 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M4 12H20" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="font-display text-2xl tracking-tight">hellopod</span>
+                    </div>
+                    <p class="text-xl text-[#737373]">The AI Reimagination Company.</p>
+                </div>
+                <div class="flex items-center gap-6">
+                    <span class="font-mono text-xs tracking-widest uppercase text-[#737373]">Follow us on</span>
+                    <div class="flex gap-5">
+                        <a href="#" class="text-[#737373] hover:text-[#0a0a0a] transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-[#737373] hover:text-[#0a0a0a] transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-[#737373] hover:text-[#0a0a0a] transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-[#e5e5e5] flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-[#737373]">
+                <p>© 2026 HelloPod. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-[#0a0a0a] transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-[#0a0a0a] transition-colors">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
